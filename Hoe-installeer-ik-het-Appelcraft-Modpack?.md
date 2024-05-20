@@ -17,7 +17,7 @@ Eens je bent ingelogd krijg je aan de linkerkant de mogelijkheid krijgen om te z
 
 Op deze pagina kan je nu in de zoekbalk naar "Appelcraft" zoeken.
 
-![image](https://github.com/Pippa015/appelcraft-modrinth-tutorial/assets/101050691/5688fe02-3a14-4494-b815-3deead8b54c6)
+![image](https://github.com/Pippa015/appelcraft-wiki/assets/101050691/10513286-13e3-4bad-8317-1ae5fc76aa1e)
 
 
 Nu moet je gewoon op "Install" klikken, wachten tot het geïnstalleerd is en dan kan je op de homepagina van de Modrinth App op "Play" klikken.

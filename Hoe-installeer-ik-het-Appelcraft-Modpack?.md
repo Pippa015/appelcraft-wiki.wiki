@@ -12,7 +12,7 @@ Als je dit gedaan hebt, doe je het bestand open en ga je door de setup totdat Mo
 Hierna open je de Modrinth App die nu geïnstalleerd is. Je zult nu de optie krijgen om in te loggen met Microsoft, wat je zult moeten doen.
 
 
-Eens je bent ingelogd zul je aan de linkerkant de mogelijkheid krijgen om te zoeken, afgebeeld met een vergrootglas.
+Eens je bent ingelogd krijg je aan de linkerkant de mogelijkheid krijgen om te zoeken, afgebeeld met een vergrootglas.
 
 
 Op deze pagina kan je nu in de zoekbalk naar "Appelcraft" zoeken.

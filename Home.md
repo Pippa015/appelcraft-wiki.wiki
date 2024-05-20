@@ -1,1 +1,1 @@
-Welcome to the appelcraft-modrinth-tutorial wiki!
+Welkom bij de Appelcraft Wiki!
